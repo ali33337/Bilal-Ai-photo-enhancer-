@@ -1,0 +1,6 @@
+{
+  "name": "Bilal AI Photo & Video Enhance",
+  "description": "A high-performance premium AI-powered photo enhancement layout and workspace custom preset styler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

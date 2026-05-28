@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#030303] text-zinc-100 font-sans antialiased selection:bg-violet-500/30 selection:text-violet-200 overflow-x-hidden;
+  }
+}
+
+/* Custom Webkit scrollbars representing fine machinery */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #040406;
+}
+::-webkit-scrollbar-thumb {
+  background: #202025;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a45;
+}
+
+/* Luxury Glass Panel shine effects */
+.glass-panel {
+  background: linear-gradient(135deg, rgba(16, 16, 24, 0.7) 0%, rgba(10, 10, 14, 0.9) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.glass-panel-accent {
+  background: linear-gradient(135deg, rgba(20, 18, 28, 0.7) 0%, rgba(10, 8, 16, 0.95) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.05);
+}
+
+/* Range input aesthetic tune-up style */
+input[type="range"] {
+  height: 4px;
+  &::-webkit-slider-thumb {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #a78bfa;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(167, 139, 250, 0.6);
+    transition: all 0.15s ease-in-out;
+  }
+  &::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 12px rgba(167, 139, 250, 0.9);
+  }
+}
+
+/* Moving Film Grain Noise simulation keyframes */
+@keyframes noise-grain {
+  0%, 100% { transform:translate(0, 0) }
+  10% { transform:translate(-1%, -1%) }
+  20% { transform:translate(-2%, 1%) }
+  30% { transform:translate(1%, -2%) }
+  40% { transform:translate(-1%, 3%) }
+  50% { transform:translate(-2%, 1%) }
+  60% { transform:translate(1%, 2%) }
+  75% { transform:translate(-1%, -1%) }
+  90% { transform:translate(2%, -2%) }
+}
+
+.animate-noise-grain {
+  animation: noise-grain 0.4s steps(4) infinite;
+}
+
